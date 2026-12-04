@@ -313,8 +313,8 @@ export function DiagnosticFormPage({
     return (
       <section className="py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
-          <div className="rounded-3xl border border-[#355779]/15 bg-[#FFFDF8] p-6 sm:p-10">
-            <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#B8CCE1]/40 text-[#355779]">
+          <div className="rounded-3xl border border-[#355779]/18 bg-[#B8CCE1] p-6 shadow-[0_10px_28px_rgba(53,87,121,0.1)] sm:p-10">
+            <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#FFFDF8] text-[#355779]">
               <CheckCircle2 className="h-6 w-6" aria-hidden="true" />
             </div>
 
@@ -325,19 +325,19 @@ export function DiagnosticFormPage({
               Obrigada por compartilhar um pouco da rotina do(a) {formData.babyName}.
             </h1>
 
-            <p className="mt-4 text-base leading-relaxed text-[#355779]/90">
+            <p className="mt-4 text-base leading-relaxed text-[#233C56]/90">
               Cada detalhe informado pelos responsáveis ajuda a construir um olhar cuidadoso,
               individualizado e respeitoso sobre o descanso do seu bebê. Agradecemos pela confiança
               em dar esse primeiro passo com a Meu Bebê Dorme.
             </p>
 
             {/* Clear Demo Mode Confirmation Banner */}
-            <div className="mt-6 rounded-2xl border border-[#355779]/18 bg-[#E8E3EF]/45 p-5">
+            <div className="mt-6 rounded-2xl border border-[#355779]/20 bg-[#FFFDF8]/90 p-5">
               <div className="flex items-start gap-3">
                 <Lock className="mt-0.5 h-5 w-5 shrink-0 text-[#355779]" aria-hidden="true" />
                 <div className="space-y-1.5 text-sm leading-relaxed text-[#233C56]">
                   <p className="font-semibold">Modo demonstrativo de privacidade ativo</p>
-                  <p className="text-[#355779]/95">
+                  <p className="text-[#233C56]/90">
                     Como este site ainda não está conectado a um servidor protegido com controle de
                     acesso, nenhuma resposta informada foi enviada pela internet nem armazenada no
                     navegador. Os dados permanecem apenas nesta tela temporária até você sair ou
@@ -348,25 +348,25 @@ export function DiagnosticFormPage({
             </div>
 
             {/* Brief overview without exposing sensitive health details needlessly */}
-            <div className="mt-6 rounded-2xl border border-[#355779]/12 bg-[#F2E9DD]/45 p-5">
+            <div className="mt-6 rounded-2xl border border-[#355779]/18 bg-[#F2E9DD]/90 p-5">
               <h2 className="font-display text-base font-semibold text-[#233C56]">
                 Resumo desta simulação de preenchimento
               </h2>
               <dl className="mt-3 grid gap-3 text-sm sm:grid-cols-2">
                 <div>
-                  <dt className="text-[#355779]/75">Responsáveis</dt>
+                  <dt className="text-[#233C56]/75">Responsáveis</dt>
                   <dd className="font-medium text-[#233C56]">{formData.caregiverNames}</dd>
                 </div>
                 <div>
-                  <dt className="text-[#355779]/75">Bebê</dt>
+                  <dt className="text-[#233C56]/75">Bebê</dt>
                   <dd className="font-medium text-[#233C56]">{formData.babyName}</dd>
                 </div>
                 <div>
-                  <dt className="text-[#355779]/75">Formato de interesse</dt>
+                  <dt className="text-[#233C56]/75">Formato de interesse</dt>
                   <dd className="font-medium text-[#233C56]">{formData.preferredPlan}</dd>
                 </div>
                 <div>
-                  <dt className="text-[#355779]/75">Contato por WhatsApp</dt>
+                  <dt className="text-[#233C56]/75">Contato por WhatsApp</dt>
                   <dd className="font-medium text-[#233C56]">
                     {formData.whatsappAuthorized ? 'Autorizado pelos responsáveis' : 'Não solicitado'}
                   </dd>
@@ -442,14 +442,14 @@ export function DiagnosticFormPage({
 
         {/* Educational + Demo Mode Transparency Banner */}
         <div className="mt-6 grid gap-3 sm:grid-cols-2">
-          <div className="flex items-start gap-3 rounded-2xl border border-[#355779]/12 bg-[#F2E9DD]/55 p-4 text-sm text-[#233C56]">
+          <div className="flex items-start gap-3 rounded-2xl border border-[#355779]/18 bg-[#B8CCE1] p-4 text-sm text-[#233C56] shadow-[0_6px_20px_rgba(53,87,121,0.08)]">
             <HeartHandshake className="mt-0.5 h-5 w-5 shrink-0 text-[#355779]" aria-hidden="true" />
             <p className="leading-relaxed">
               <strong className="font-semibold">Caráter educativo:</strong> este formulário é um
               levantamento educativo da rotina, não um instrumento de diagnóstico médico.
             </p>
           </div>
-          <div className="flex items-start gap-3 rounded-2xl border border-[#355779]/12 bg-[#E8E3EF]/45 p-4 text-sm text-[#233C56]">
+          <div className="flex items-start gap-3 rounded-2xl border border-[#355779]/18 bg-[#B8CCE1] p-4 text-sm text-[#233C56] shadow-[0_6px_20px_rgba(53,87,121,0.08)]">
             <Lock className="mt-0.5 h-5 w-5 shrink-0 text-[#355779]" aria-hidden="true" />
             <p className="leading-relaxed">
               <strong className="font-semibold">Versão demonstrativa:</strong> sem armazenamento
@@ -459,15 +459,15 @@ export function DiagnosticFormPage({
         </div>
 
         {/* Progress Indicator */}
-        <div className="mt-8 rounded-2xl border border-[#355779]/12 bg-[#FFFDF8] p-5">
+        <div className="mt-8 rounded-2xl border border-[#355779]/18 bg-[#B8CCE1] p-5 shadow-[0_6px_20px_rgba(53,87,121,0.08)]">
           <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
             <span className="font-semibold text-[#233C56] tabular-nums">
               Etapa {step} de 4 — {STEP_META[step - 1].title}
             </span>
-            <span className="text-[#355779]/80 tabular-nums">{progressPercent}%</span>
+            <span className="text-[#233C56]/85 tabular-nums">{progressPercent}%</span>
           </div>
           <div
-            className="mt-3 h-2 w-full overflow-hidden rounded-full bg-[#B8CCE1]/35"
+            className="mt-3 h-2 w-full overflow-hidden rounded-full bg-[#FFFDF8]/70"
             role="progressbar"
             aria-valuenow={step}
             aria-valuemin={1}
@@ -497,8 +497,8 @@ export function DiagnosticFormPage({
                     isCurrent
                       ? 'bg-[#355779] font-semibold text-[#FFFDF8]'
                       : isPast
-                        ? 'bg-[#B8CCE1]/35 font-medium text-[#233C56] hover:bg-[#B8CCE1]/55'
-                        : 'bg-[#F2E9DD]/40 text-[#355779]/65'
+                        ? 'bg-[#FFFDF8]/85 font-medium text-[#233C56] hover:bg-[#FFFDF8]'
+                        : 'bg-[#FFFDF8]/50 text-[#233C56]/75'
                   }`}
                 >
                   <span className="block tabular-nums">Etapa {item.number}</span>
@@ -535,16 +535,16 @@ export function DiagnosticFormPage({
         <form
           onSubmit={handleSubmit}
           noValidate
-          className="mt-6 rounded-3xl border border-[#355779]/12 bg-[#FFFDF8] p-6 sm:p-8"
+          className="mt-6 rounded-3xl border border-[#355779]/18 bg-[#B8CCE1] p-6 shadow-[0_10px_28px_rgba(53,87,121,0.1)] sm:p-8"
         >
           {/* STEP 1 */}
           {step === 1 && (
             <div className="space-y-6">
-              <div className="border-b border-[#355779]/10 pb-4">
+              <div className="border-b border-[#355779]/15 pb-4">
                 <h2 className="font-display text-xl font-semibold text-[#233C56] sm:text-2xl">
                   Etapa 1 – Dados básicos e saúde
                 </h2>
-                <p className="mt-1 text-sm text-[#355779]/85">
+                <p className="mt-1 text-sm text-[#233C56]/85">
                   Informações iniciais sobre o bebê, os cuidadores e o acompanhamento pediátrico.
                 </p>
               </div>
@@ -630,7 +630,7 @@ export function DiagnosticFormPage({
                       key={option.value}
                       className={`inline-flex min-h-[42px] cursor-pointer items-center gap-2 rounded-xl border px-4 py-2 text-sm transition-colors ${
                         formData.premature === option.value
-                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-medium text-[#233C56]'
+                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
                           : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
                       }`}
                     >
@@ -680,7 +680,7 @@ export function DiagnosticFormPage({
                       key={option.value}
                       className={`inline-flex min-h-[42px] cursor-pointer items-center gap-2 rounded-xl border px-4 py-2 text-sm transition-colors ${
                         formData.healthCondition === option.value
-                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-medium text-[#233C56]'
+                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
                           : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
                       }`}
                     >
@@ -723,7 +723,7 @@ export function DiagnosticFormPage({
                       key={option.value}
                       className={`inline-flex min-h-[42px] cursor-pointer items-center gap-2 rounded-xl border px-4 py-2 text-sm transition-colors ${
                         formData.medications === option.value
-                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-medium text-[#233C56]'
+                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
                           : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
                       }`}
                     >
@@ -765,7 +765,7 @@ export function DiagnosticFormPage({
                       key={option}
                       className={`flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xl border px-3.5 py-2.5 text-sm transition-colors ${
                         formData.pediatricGrowthCheck === option
-                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-medium text-[#233C56]'
+                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
                           : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
                       }`}
                     >
@@ -788,11 +788,11 @@ export function DiagnosticFormPage({
           {/* STEP 2 */}
           {step === 2 && (
             <div className="space-y-6">
-              <div className="border-b border-[#355779]/10 pb-4">
+              <div className="border-b border-[#355779]/15 pb-4">
                 <h2 className="font-display text-xl font-semibold text-[#233C56] sm:text-2xl">
                   Etapa 2 – Alimentação e rotina diurna
                 </h2>
-                <p className="mt-1 text-sm text-[#355779]/85">
+                <p className="mt-1 text-sm text-[#233C56]/85">
                   Como transcorre o dia do bebê, suas sonecas, alimentação e rede de cuidados.
                 </p>
               </div>
@@ -808,7 +808,7 @@ export function DiagnosticFormPage({
                       key={option}
                       className={`flex min-h-[44px] cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-2.5 text-sm transition-colors ${
                         formData.feedingType === option
-                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-medium text-[#233C56]'
+                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
                           : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
                       }`}
                     >
@@ -903,11 +903,11 @@ export function DiagnosticFormPage({
           {/* STEP 3 */}
           {step === 3 && (
             <div className="space-y-6">
-              <div className="border-b border-[#355779]/10 pb-4">
+              <div className="border-b border-[#355779]/15 pb-4">
                 <h2 className="font-display text-xl font-semibold text-[#233C56] sm:text-2xl">
                   Etapa 3 – Sono noturno e ambiente
                 </h2>
-                <p className="mt-1 text-sm text-[#355779]/85">
+                <p className="mt-1 text-sm text-[#233C56]/85">
                   Detalhes sobre o quarto, o ritual noturno, os despertares e a segurança do espaço
                   de sono.
                 </p>
@@ -922,7 +922,7 @@ export function DiagnosticFormPage({
                       key={option}
                       className={`flex min-h-[44px] cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-2.5 text-sm transition-colors ${
                         formData.nightSleepPlace === option
-                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-medium text-[#233C56]'
+                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
                           : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
                       }`}
                     >
@@ -1039,14 +1039,14 @@ export function DiagnosticFormPage({
               </div>
 
               {/* Perguntas adicionais de Segurança do Sono e Sinais Pediátricos */}
-              <div className="rounded-2xl border border-[#355779]/15 bg-[#F2E9DD]/45 p-5 space-y-5">
+              <div className="rounded-2xl border border-[#355779]/18 bg-[#F2E9DD]/90 p-5 space-y-5">
                 <div className="flex items-start gap-2.5">
                   <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#355779]" aria-hidden="true" />
                   <div>
                     <h3 className="font-display text-base font-semibold text-[#233C56]">
                       Segurança do ambiente e observação de sinais importantes
                     </h3>
-                    <p className="mt-0.5 text-xs leading-relaxed text-[#355779]/85">
+                    <p className="mt-0.5 text-xs leading-relaxed text-[#233C56]/85">
                       Essas perguntas nos ajudam a orientar cuidados preventivos de sono seguro e
                       identificar pontos que merecem conversa com o pediatra.
                     </p>
@@ -1158,7 +1158,7 @@ export function DiagnosticFormPage({
                         key={option.value}
                         className={`inline-flex min-h-[42px] cursor-pointer items-center gap-2 rounded-xl border px-4 py-2 text-sm transition-colors ${
                           formData.respiratoryOrClinicalSigns === option.value
-                            ? 'border-[#355779] bg-[#B8CCE1]/30 font-medium text-[#233C56]'
+                            ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
                             : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
                         }`}
                       >
@@ -1209,11 +1209,11 @@ export function DiagnosticFormPage({
           {/* STEP 4 */}
           {step === 4 && (
             <div className="space-y-6">
-              <div className="border-b border-[#355779]/10 pb-4">
+              <div className="border-b border-[#355779]/15 pb-4">
                 <h2 className="font-display text-xl font-semibold text-[#233C56] sm:text-2xl">
                   Etapa 4 – Expectativas da família
                 </h2>
-                <p className="mt-1 text-sm text-[#355779]/85">
+                <p className="mt-1 text-sm text-[#233C56]/85">
                   Queremos ouvir o que faz sentido para vocês e respeitar os limites da família.
                 </p>
               </div>
@@ -1229,7 +1229,7 @@ export function DiagnosticFormPage({
                       key={option}
                       className={`flex min-h-[44px] cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-2.5 text-sm transition-colors ${
                         formData.fatigueLevel === option
-                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-medium text-[#233C56]'
+                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
                           : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
                       }`}
                     >
@@ -1296,7 +1296,7 @@ export function DiagnosticFormPage({
               </div>
 
               {/* Autorização de WhatsApp */}
-              <div className="rounded-2xl border border-[#355779]/15 bg-[#F2E9DD]/45 p-5 space-y-3">
+              <div className="rounded-2xl border border-[#355779]/18 bg-[#F2E9DD]/90 p-5 space-y-3">
                 <label className="flex cursor-pointer items-start gap-3 text-sm text-[#233C56]">
                   <input
                     type="checkbox"
@@ -1315,7 +1315,7 @@ export function DiagnosticFormPage({
                   <div className="pl-7">
                     <label
                       htmlFor="whatsappContact"
-                      className="block text-xs font-medium text-[#355779]"
+                      className="block text-xs font-medium text-[#233C56]"
                     >
                       Número de WhatsApp com DDD *
                     </label>
@@ -1332,7 +1332,7 @@ export function DiagnosticFormPage({
               </div>
 
               {/* Aviso de privacidade e consentimento específico (LGPD dados da criança e saúde) */}
-              <div className="rounded-2xl border border-[#355779]/18 bg-[#E8E3EF]/45 p-5 space-y-3">
+              <div className="rounded-2xl border border-[#355779]/20 bg-[#FFFDF8]/90 p-5 space-y-3">
                 <p className="text-xs leading-relaxed text-[#233C56]">
                   <strong className="font-semibold">
                     Privacidade e proteção de dados da criança (LGPD):

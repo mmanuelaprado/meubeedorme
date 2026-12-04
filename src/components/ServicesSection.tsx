@@ -11,21 +11,21 @@ const SERVICES = [
     title: 'Avaliação da Rotina',
     description:
       'Levantamento dos hábitos atuais, horários, ambiente de descanso e dificuldades relatadas pelos responsáveis.',
-    surface: 'bg-[#FFFDF8]/92 shadow-[0_6px_24px_rgba(53,87,121,0.06)]',
+    surface: 'bg-[#B8CCE1] shadow-[0_8px_24px_rgba(53,87,121,0.1)]',
   },
   {
     index: '02.',
     title: 'Plano Personalizado',
     description:
       'Material educativo elaborado considerando a idade, a rotina e as necessidades relatadas pela família.',
-    surface: 'bg-[#FFFDF8]/92 shadow-[0_6px_24px_rgba(53,87,121,0.06)]',
+    surface: 'bg-[#B8CCE1] shadow-[0_8px_24px_rgba(53,87,121,0.1)]',
   },
   {
     index: '03.',
     title: 'Acompanhamento Individual',
     description:
       'Suporte online durante o período contratado para acompanhar a implementação das orientações e esclarecer dúvidas dentro do escopo da consultoria.',
-    surface: 'bg-[#FFFDF8]/92 shadow-[0_6px_24px_rgba(53,87,121,0.06)]',
+    surface: 'bg-[#B8CCE1] shadow-[0_8px_24px_rgba(53,87,121,0.1)]',
   },
 ];
 
@@ -83,16 +83,16 @@ export function ServicesSection({onSelectPlan}: ServicesSectionProps) {
               whileInView={{opacity: 1, y: 0}}
               viewport={{once: true, margin: '-50px'}}
               transition={{duration: 0.45, delay: idx * 0.06, ease: [0.16, 1, 0.3, 1]}}
-              className={`flex flex-col justify-between rounded-2xl border border-[#B8CCE1]/60 p-6 sm:p-7 ${service.surface}`}
+              className={`flex flex-col justify-between rounded-2xl border border-[#355779]/18 p-6 sm:p-7 ${service.surface}`}
             >
               <div>
-                <p className="font-display text-sm font-semibold tracking-wide text-[#355779]/75 tabular-nums">
+                <p className="font-display text-sm font-semibold tracking-wide text-[#355779] tabular-nums">
                   {service.index}
                 </p>
-                <h3 className="font-display mt-2 text-xl font-semibold text-[#355779]">
+                <h3 className="font-display mt-2 text-xl font-semibold text-[#233C56]">
                   {service.title}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#2B435C] sm:text-base">
+                <p className="mt-3 text-sm leading-relaxed text-[#233C56]/90 sm:text-base">
                   {service.description}
                 </p>
               </div>
@@ -101,13 +101,13 @@ export function ServicesSection({onSelectPlan}: ServicesSectionProps) {
         </div>
 
         {/* Accompaniment Options: 15 and 21 days */}
-        <div className="mt-12 rounded-3xl border border-[#B8CCE1]/60 bg-[#F2E9DD]/65 p-6 shadow-[0_6px_24px_rgba(53,87,121,0.05)] backdrop-blur-sm sm:p-8 lg:p-10">
-          <div className="flex flex-col justify-between gap-4 border-b border-[#355779]/10 pb-6 md:flex-row md:items-end">
+        <div className="mt-12 rounded-3xl border border-[#355779]/18 bg-[#B8CCE1]/55 p-6 shadow-[0_8px_24px_rgba(53,87,121,0.08)] backdrop-blur-sm sm:p-8 lg:p-10">
+          <div className="flex flex-col justify-between gap-4 border-b border-[#355779]/15 pb-6 md:flex-row md:items-end">
             <div className="max-w-xl">
-              <h3 className="font-display text-xl font-semibold text-[#355779] sm:text-2xl">
+              <h3 className="font-display text-xl font-semibold text-[#233C56] sm:text-2xl">
                 Opções de acompanhamento individual
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#2B435C] sm:text-base">
+              <p className="mt-2 text-sm leading-relaxed text-[#233C56]/90 sm:text-base">
                 Todos os formatos incluem a avaliação inicial, a conversa online e o plano educativo
                 personalizado, variando o tempo de suporte diário.
               </p>
@@ -118,7 +118,7 @@ export function ServicesSection({onSelectPlan}: ServicesSectionProps) {
             {ACCOMPANIMENT_PLANS.map((plan) => (
               <div
                 key={plan.duration}
-                className="flex flex-col justify-between rounded-2xl border border-[#B8CCE1]/60 bg-[#FFFDF8] p-6 shadow-[0_6px_20px_rgba(53,87,121,0.05)] sm:p-7"
+                className="flex flex-col justify-between rounded-2xl border border-[#355779]/18 bg-[#B8CCE1] p-6 shadow-[0_6px_20px_rgba(53,87,121,0.08)] sm:p-7"
               >
                 <div>
                   <div className="flex items-baseline justify-between gap-4">
@@ -129,7 +129,7 @@ export function ServicesSection({onSelectPlan}: ServicesSectionProps) {
                       {plan.duration}
                     </span>
                   </div>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#355779]/85">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#233C56]/85">
                     {plan.summary}
                   </p>
                   <ul className="mt-5 space-y-2.5 border-t border-[#355779]/10 pt-5">

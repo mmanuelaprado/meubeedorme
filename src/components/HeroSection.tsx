@@ -85,7 +85,7 @@ export function HeroSection({onExploreConsultoria, onStartForm}: HeroSectionProp
               <path d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646Z" />
             </svg>
 
-            <div className="relative overflow-hidden rounded-3xl border border-[#B8CCE1]/50 bg-[#F2E9DD]/40 p-2.5 sm:p-3.5">
+            <div className="relative overflow-hidden rounded-3xl border border-[#355779]/20 bg-[#B8CCE1] p-2.5 shadow-[0_10px_28px_rgba(53,87,121,0.1)] sm:p-3.5">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#FFFDF8]">
                 <img
                   src="/src/assets/images/photo_hero_nursery_1796409592746.jpg"

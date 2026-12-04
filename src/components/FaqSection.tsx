@@ -29,7 +29,7 @@ export function FaqSection() {
           </p>
         </div>
 
-        <div className="mt-10 divide-y divide-[#B8CCE1]/50 rounded-3xl border border-[#B8CCE1]/60 bg-[#FFFDF8]/92 shadow-[0_6px_24px_rgba(53,87,121,0.06)] backdrop-blur-sm">
+        <div className="mt-10 divide-y divide-[#355779]/15 rounded-3xl border border-[#355779]/18 bg-[#B8CCE1] shadow-[0_8px_24px_rgba(53,87,121,0.1)]">
           {FAQ_ITEMS.map((item) => {
             const isOpen = openId === item.id;
             return (
@@ -41,12 +41,12 @@ export function FaqSection() {
                   aria-controls={`faq-panel-${item.id}`}
                   className="flex min-h-[56px] w-full items-center justify-between gap-4 py-5 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#355779]"
                 >
-                  <span className="font-display text-base font-semibold text-[#355779] sm:text-lg">
+                  <span className="font-display text-base font-semibold text-[#233C56] sm:text-lg">
                     {item.question}
                   </span>
                   <ChevronDown
                     aria-hidden="true"
-                    className={`h-5 w-5 shrink-0 text-[#355779] transition-transform duration-200 ${
+                    className={`h-5 w-5 shrink-0 text-[#233C56] transition-transform duration-200 ${
                       isOpen ? 'rotate-180' : ''
                     }`}
                   />
@@ -54,7 +54,7 @@ export function FaqSection() {
                 {isOpen && (
                   <div
                     id={`faq-panel-${item.id}`}
-                    className="pb-6 pr-4 text-sm leading-relaxed text-[#2B435C] sm:text-base"
+                    className="pb-6 pr-4 text-sm leading-relaxed text-[#233C56]/92 sm:text-base"
                   >
                     {item.answer}
                   </div>

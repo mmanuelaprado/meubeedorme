@@ -38,7 +38,7 @@ export function AboutSection() {
             transition={{duration: 0.5, ease: [0.16, 1, 0.3, 1]}}
             className="order-2 lg:order-1 lg:col-span-5"
           >
-            <div className="h-full overflow-hidden rounded-3xl border border-[#355779]/12 bg-[#FFFDF8] p-2.5 sm:p-3">
+            <div className="h-full overflow-hidden rounded-3xl border border-[#355779]/20 bg-[#B8CCE1] p-2.5 shadow-[0_10px_28px_rgba(53,87,121,0.1)] sm:p-3">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#F2E9DD]/40 lg:aspect-auto lg:h-full lg:min-h-[380px]">
                 <img
                   src="/src/assets/images/photo_about_nursery_1796409593522.jpg"

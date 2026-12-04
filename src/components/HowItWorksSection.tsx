@@ -12,7 +12,7 @@ const STEPS = [
     description:
       'Os responsáveis preenchem o formulário sobre a rotina e os hábitos de sono.',
     icon: ClipboardList,
-    tone: 'bg-[#F7D889]/45 text-[#233C56]',
+    tone: 'bg-[#FFFDF8] text-[#355779]',
   },
   {
     number: '02',
@@ -20,7 +20,7 @@ const STEPS = [
     description:
       'Realizamos uma reunião online para conhecer melhor a realidade da família.',
     icon: Video,
-    tone: 'bg-[#B8CCE1]/55 text-[#233C56]',
+    tone: 'bg-[#F7D889] text-[#233C56]',
   },
   {
     number: '03',
@@ -28,7 +28,7 @@ const STEPS = [
     description:
       'A família recebe orientações personalizadas sobre organização da rotina.',
     icon: BookOpenCheck,
-    tone: 'bg-[#E8E3EF] text-[#233C56]',
+    tone: 'bg-[#FFFDF8] text-[#355779]',
   },
   {
     number: '04',
@@ -85,7 +85,7 @@ export function HowItWorksSection({onStartForm}: HowItWorksSectionProps) {
                   whileInView={{opacity: 1, y: 0}}
                   viewport={{once: true, margin: '-40px'}}
                   transition={{duration: 0.45, delay: index * 0.07, ease: [0.16, 1, 0.3, 1]}}
-                  className="relative flex flex-col rounded-2xl border border-[#B8CCE1]/60 bg-[#FFFDF8]/92 p-6 shadow-[0_6px_24px_rgba(53,87,121,0.06)] backdrop-blur-sm"
+                  className="relative flex flex-col rounded-2xl border border-[#355779]/18 bg-[#B8CCE1] p-6 shadow-[0_8px_24px_rgba(53,87,121,0.1)]"
                 >
                   <div className="flex items-center justify-between gap-3">
                     <div
@@ -93,15 +93,15 @@ export function HowItWorksSection({onStartForm}: HowItWorksSectionProps) {
                     >
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </div>
-                    <span className="font-display text-2xl font-semibold text-[#355779]/30 tabular-nums">
+                    <span className="font-display text-2xl font-semibold text-[#355779]/45 tabular-nums">
                       {step.number}
                     </span>
                   </div>
 
-                  <h3 className="font-display mt-5 text-lg font-semibold text-[#355779]">
+                  <h3 className="font-display mt-5 text-lg font-semibold text-[#233C56]">
                     {step.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#2B435C]">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#233C56]/90">
                     {step.description}
                   </p>
                 </motion.div>

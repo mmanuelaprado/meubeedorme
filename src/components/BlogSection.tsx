@@ -47,7 +47,7 @@ export function BlogSection({onSelectArticle}: BlogSectionProps) {
               whileInView={{opacity: 1, y: 0}}
               viewport={{once: true, margin: '-40px'}}
               transition={{duration: 0.45, delay: index * 0.04, ease: [0.16, 1, 0.3, 1]}}
-              className="group flex flex-col justify-between rounded-2xl border border-[#B8CCE1]/60 bg-[#FFFDF8]/92 p-4 shadow-[0_6px_24px_rgba(53,87,121,0.06)] backdrop-blur-sm transition-colors duration-150 hover:border-[#355779]/35"
+              className="group flex flex-col justify-between rounded-2xl border border-[#355779]/18 bg-[#B8CCE1] p-4 shadow-[0_8px_24px_rgba(53,87,121,0.1)] transition-colors duration-150 hover:border-[#355779]/40"
             >
               <div>
                 <button
@@ -59,23 +59,23 @@ export function BlogSection({onSelectArticle}: BlogSectionProps) {
                 </button>
 
                 <div className="mt-4 px-1">
-                  <div className="flex items-center gap-2 text-xs text-[#355779]/75">
+                  <div className="flex items-center gap-2 text-xs text-[#233C56]/80">
                     <span>{article.category}</span>
                     <span aria-hidden="true">·</span>
                     <span>{article.readTime}</span>
                   </div>
 
-                  <h3 className="font-display mt-2 text-lg leading-snug font-semibold text-[#355779]">
+                  <h3 className="font-display mt-2 text-lg leading-snug font-semibold text-[#233C56]">
                     <button
                       type="button"
                       onClick={() => onSelectArticle(article)}
-                      className="text-left transition-colors group-hover:text-[#233C56] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#355779]"
+                      className="text-left transition-colors group-hover:text-[#355779] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#355779]"
                     >
                       {article.title}
                     </button>
                   </h3>
 
-                  <p className="mt-2 text-sm leading-relaxed text-[#2B435C]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#233C56]/90">
                     {article.excerpt}
                   </p>
                 </div>
@@ -85,7 +85,7 @@ export function BlogSection({onSelectArticle}: BlogSectionProps) {
                 <button
                   type="button"
                   onClick={() => onSelectArticle(article)}
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#355779] transition-colors hover:text-[#233C56]"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#233C56] transition-colors hover:text-[#355779]"
                 >
                   <span>Ler artigo completo</span>
                   <ArrowRight className="h-4 w-4 transition-transform duration-150 group-hover:translate-x-0.5" />
