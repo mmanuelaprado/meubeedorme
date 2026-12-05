@@ -71,6 +71,35 @@
   }
 }
 
+@keyframes skyDrift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes moonSway {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(-2deg);
+  }
+}
+
+@keyframes starGlow {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(0.88);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.14);
+  }
+}
+
 .animate-twinkle {
   animation: twinkle 4.5s ease-in-out infinite;
 }
@@ -87,11 +116,32 @@
   animation: floatGentle 6.5s ease-in-out infinite;
 }
 
+.animate-sky-drift {
+  animation: skyDrift 38s linear infinite;
+}
+
+.animate-sky-drift-slow {
+  animation: skyDrift 58s linear infinite;
+}
+
+.animate-moon-sway {
+  animation: moonSway 7.5s ease-in-out infinite;
+}
+
+.animate-star-glow {
+  animation: starGlow 4.2s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-twinkle,
   .animate-twinkle-delayed,
   .animate-float-slow,
-  .animate-float-gentle {
+  .animate-float-gentle,
+  .animate-sky-drift,
+  .animate-sky-drift-slow,
+  .animate-moon-sway,
+  .animate-star-glow {
     animation: none !important;
   }
 }
+

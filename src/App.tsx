@@ -14,6 +14,7 @@ import {DiagnosticFormPage} from './components/DiagnosticFormPage';
 import {FaqSection} from './components/FaqSection';
 import {FloatingWhatsAppButton} from './components/FloatingWhatsAppButton';
 import {Footer} from './components/Footer';
+import {FooterSkyStrip} from './components/FooterSkyStrip';
 import {Header} from './components/Header';
 import {HeroSection} from './components/HeroSection';
 import {HowItWorksSection} from './components/HowItWorksSection';
@@ -194,6 +195,8 @@ export default function App() {
           />
         )}
       </main>
+
+      <FooterSkyStrip />
 
       <Footer
         onNavigateHomeSection={navigateHomeSection}
