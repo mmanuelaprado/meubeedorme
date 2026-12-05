@@ -313,31 +313,31 @@ export function DiagnosticFormPage({
     return (
       <section className="py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
-          <div className="rounded-3xl border border-[#355779]/18 bg-[#B8CCE1] p-6 shadow-[0_10px_28px_rgba(53,87,121,0.1)] sm:p-10">
-            <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#FFFDF8] text-[#355779]">
+          <div className="rounded-3xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-6 shadow-[0_10px_28px_rgba(53,87,121,0.08)] backdrop-blur-xs sm:p-10">
+            <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#B8CCE1]/35 text-[#355779]">
               <CheckCircle2 className="h-6 w-6" aria-hidden="true" />
             </div>
 
             <h1
-              className="font-display mt-5 text-2xl font-semibold text-[#233C56] sm:text-3xl"
+              className="font-display mt-5 text-2xl font-semibold text-[#355779] sm:text-3xl"
               style={{textWrap: 'balance'}}
             >
               Obrigada por compartilhar um pouco da rotina do(a) {formData.babyName}.
             </h1>
 
-            <p className="mt-4 text-base leading-relaxed text-[#233C56]/90">
+            <p className="mt-4 text-base leading-relaxed text-[#355779]/90">
               Cada detalhe informado pelos responsáveis ajuda a construir um olhar cuidadoso,
               individualizado e respeitoso sobre o descanso do seu bebê. Agradecemos pela confiança
               em dar esse primeiro passo com a Meu Bebê Dorme.
             </p>
 
             {/* Clear Demo Mode Confirmation Banner */}
-            <div className="mt-6 rounded-2xl border border-[#355779]/20 bg-[#FFFDF8]/90 p-5">
+            <div className="mt-6 rounded-2xl border border-[#F2E9DD] bg-[#E8E3EF]/40 p-5">
               <div className="flex items-start gap-3">
                 <Lock className="mt-0.5 h-5 w-5 shrink-0 text-[#355779]" aria-hidden="true" />
-                <div className="space-y-1.5 text-sm leading-relaxed text-[#233C56]">
+                <div className="space-y-1.5 text-sm leading-relaxed text-[#355779]">
                   <p className="font-semibold">Modo demonstrativo de privacidade ativo</p>
-                  <p className="text-[#233C56]/90">
+                  <p className="text-[#355779]/90">
                     Como este site ainda não está conectado a um servidor protegido com controle de
                     acesso, nenhuma resposta informada foi enviada pela internet nem armazenada no
                     navegador. Os dados permanecem apenas nesta tela temporária até você sair ou
@@ -348,26 +348,26 @@ export function DiagnosticFormPage({
             </div>
 
             {/* Brief overview without exposing sensitive health details needlessly */}
-            <div className="mt-6 rounded-2xl border border-[#355779]/18 bg-[#F2E9DD]/90 p-5">
-              <h2 className="font-display text-base font-semibold text-[#233C56]">
+            <div className="mt-6 rounded-2xl border border-[#F2E9DD] bg-[#F2E9DD]/45 p-5">
+              <h2 className="font-display text-base font-semibold text-[#355779]">
                 Resumo desta simulação de preenchimento
               </h2>
               <dl className="mt-3 grid gap-3 text-sm sm:grid-cols-2">
                 <div>
-                  <dt className="text-[#233C56]/75">Responsáveis</dt>
-                  <dd className="font-medium text-[#233C56]">{formData.caregiverNames}</dd>
+                  <dt className="text-[#355779]/75">Responsáveis</dt>
+                  <dd className="font-medium text-[#355779]">{formData.caregiverNames}</dd>
                 </div>
                 <div>
-                  <dt className="text-[#233C56]/75">Bebê</dt>
-                  <dd className="font-medium text-[#233C56]">{formData.babyName}</dd>
+                  <dt className="text-[#355779]/75">Bebê</dt>
+                  <dd className="font-medium text-[#355779]">{formData.babyName}</dd>
                 </div>
                 <div>
-                  <dt className="text-[#233C56]/75">Formato de interesse</dt>
-                  <dd className="font-medium text-[#233C56]">{formData.preferredPlan}</dd>
+                  <dt className="text-[#355779]/75">Formato de interesse</dt>
+                  <dd className="font-medium text-[#355779]">{formData.preferredPlan}</dd>
                 </div>
                 <div>
-                  <dt className="text-[#233C56]/75">Contato por WhatsApp</dt>
-                  <dd className="font-medium text-[#233C56]">
+                  <dt className="text-[#355779]/75">Contato por WhatsApp</dt>
+                  <dd className="font-medium text-[#355779]">
                     {formData.whatsappAuthorized ? 'Autorizado pelos responsáveis' : 'Não solicitado'}
                   </dd>
                 </div>
@@ -391,7 +391,7 @@ export function DiagnosticFormPage({
               <button
                 type="button"
                 onClick={onBackHome}
-                className="inline-flex min-h-[46px] items-center justify-center rounded-xl border border-[#355779]/25 bg-[#FFFDF8] px-5 py-2.5 text-sm font-semibold text-[#355779] transition-colors hover:bg-[#F2E9DD]/60"
+                className="inline-flex min-h-[46px] items-center justify-center rounded-xl border border-[#B8CCE1] bg-[#FFFDF8] px-5 py-2.5 text-sm font-semibold text-[#355779] transition-colors hover:bg-[#F2E9DD]/60"
               >
                 Voltar para o início
               </button>
@@ -399,7 +399,7 @@ export function DiagnosticFormPage({
               <button
                 type="button"
                 onClick={handleResetDemo}
-                className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium text-[#355779]/85 transition-colors hover:bg-[#F2E9DD]/60 hover:text-[#233C56]"
+                className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium text-[#355779]/85 transition-colors hover:bg-[#F2E9DD]/60 hover:text-[#355779]"
               >
                 <RotateCcw className="h-4 w-4 shrink-0" />
                 <span>Limpar dados da tela</span>
@@ -417,19 +417,19 @@ export function DiagnosticFormPage({
         <button
           type="button"
           onClick={onBackHome}
-          className="inline-flex min-h-[40px] items-center gap-2 text-sm font-medium text-[#355779] transition-colors hover:text-[#233C56]"
+          className="inline-flex min-h-[42px] items-center gap-2 rounded-xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 px-4 py-2 text-sm font-semibold text-[#355779] shadow-xs transition-colors hover:border-[#B8CCE1] hover:bg-[#FFFDF8]"
         >
           <ArrowLeft className="h-4 w-4" />
           <span>Voltar para a página inicial</span>
         </button>
 
         {/* Page Header */}
-        <div className="mt-5">
+        <div className="mt-5 rounded-3xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-6 shadow-[0_8px_24px_rgba(53,87,121,0.07)] backdrop-blur-xs sm:p-8">
           <p className="text-sm font-medium text-[#355779]/80">
             Levantamento inicial educativo
           </p>
           <h1
-            className="font-display mt-2 text-3xl font-semibold tracking-normal text-[#233C56] sm:text-4xl"
+            className="font-display mt-2 text-3xl font-semibold tracking-normal text-[#355779] sm:text-4xl"
             style={{textWrap: 'balance'}}
           >
             Conhecendo o soninho do seu bebê
@@ -441,15 +441,15 @@ export function DiagnosticFormPage({
         </div>
 
         {/* Educational + Demo Mode Transparency Banner */}
-        <div className="mt-6 grid gap-3 sm:grid-cols-2">
-          <div className="flex items-start gap-3 rounded-2xl border border-[#355779]/18 bg-[#B8CCE1] p-4 text-sm text-[#233C56] shadow-[0_6px_20px_rgba(53,87,121,0.08)]">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2">
+          <div className="flex items-start gap-3 rounded-2xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-5 text-sm text-[#355779] shadow-[0_8px_24px_rgba(53,87,121,0.07)] backdrop-blur-xs">
             <HeartHandshake className="mt-0.5 h-5 w-5 shrink-0 text-[#355779]" aria-hidden="true" />
             <p className="leading-relaxed">
               <strong className="font-semibold">Caráter educativo:</strong> este formulário é um
               levantamento educativo da rotina, não um instrumento de diagnóstico médico.
             </p>
           </div>
-          <div className="flex items-start gap-3 rounded-2xl border border-[#355779]/18 bg-[#B8CCE1] p-4 text-sm text-[#233C56] shadow-[0_6px_20px_rgba(53,87,121,0.08)]">
+          <div className="flex items-start gap-3 rounded-2xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-5 text-sm text-[#355779] shadow-[0_8px_24px_rgba(53,87,121,0.07)] backdrop-blur-xs">
             <Lock className="mt-0.5 h-5 w-5 shrink-0 text-[#355779]" aria-hidden="true" />
             <p className="leading-relaxed">
               <strong className="font-semibold">Versão demonstrativa:</strong> sem armazenamento
@@ -459,15 +459,15 @@ export function DiagnosticFormPage({
         </div>
 
         {/* Progress Indicator */}
-        <div className="mt-8 rounded-2xl border border-[#355779]/18 bg-[#B8CCE1] p-5 shadow-[0_6px_20px_rgba(53,87,121,0.08)]">
+        <div className="mt-6 rounded-2xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-5 shadow-[0_8px_24px_rgba(53,87,121,0.07)] backdrop-blur-xs sm:p-6">
           <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
-            <span className="font-semibold text-[#233C56] tabular-nums">
+            <span className="font-semibold text-[#355779] tabular-nums">
               Etapa {step} de 4 — {STEP_META[step - 1].title}
             </span>
-            <span className="text-[#233C56]/85 tabular-nums">{progressPercent}%</span>
+            <span className="text-[#355779]/80 tabular-nums">{progressPercent}%</span>
           </div>
           <div
-            className="mt-3 h-2 w-full overflow-hidden rounded-full bg-[#FFFDF8]/70"
+            className="mt-3 h-2 w-full overflow-hidden rounded-full bg-[#F2E9DD]"
             role="progressbar"
             aria-valuenow={step}
             aria-valuemin={1}
@@ -497,8 +497,8 @@ export function DiagnosticFormPage({
                     isCurrent
                       ? 'bg-[#355779] font-semibold text-[#FFFDF8]'
                       : isPast
-                        ? 'bg-[#FFFDF8]/85 font-medium text-[#233C56] hover:bg-[#FFFDF8]'
-                        : 'bg-[#FFFDF8]/50 text-[#233C56]/75'
+                        ? 'bg-[#B8CCE1]/35 font-medium text-[#355779] hover:bg-[#B8CCE1]/50'
+                        : 'bg-[#F2E9DD]/55 text-[#355779]/70'
                   }`}
                 >
                   <span className="block tabular-nums">Etapa {item.number}</span>
@@ -513,7 +513,7 @@ export function DiagnosticFormPage({
         {stepErrors.length > 0 && (
           <div
             role="alert"
-            className="mt-6 rounded-2xl border border-amber-700/25 bg-[#F7D889]/35 p-4 text-sm text-[#233C56]"
+            className="mt-6 rounded-2xl border border-amber-700/25 bg-[#FFFDF8] p-4 text-sm text-[#355779] shadow-[0_8px_24px_rgba(53,87,121,0.08)]"
           >
             <div className="flex items-start gap-2.5">
               <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#355779]" aria-hidden="true" />
@@ -535,16 +535,16 @@ export function DiagnosticFormPage({
         <form
           onSubmit={handleSubmit}
           noValidate
-          className="mt-6 rounded-3xl border border-[#355779]/18 bg-[#B8CCE1] p-6 shadow-[0_10px_28px_rgba(53,87,121,0.1)] sm:p-8"
+          className="mt-6 rounded-3xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-6 shadow-[0_10px_28px_rgba(53,87,121,0.08)] backdrop-blur-xs sm:p-8"
         >
           {/* STEP 1 */}
           {step === 1 && (
             <div className="space-y-6">
-              <div className="border-b border-[#355779]/15 pb-4">
-                <h2 className="font-display text-xl font-semibold text-[#233C56] sm:text-2xl">
+              <div className="border-b border-[#F2E9DD] pb-4">
+                <h2 className="font-display text-xl font-semibold text-[#355779] sm:text-2xl">
                   Etapa 1 – Dados básicos e saúde
                 </h2>
-                <p className="mt-1 text-sm text-[#233C56]/85">
+                <p className="mt-1 text-sm text-[#355779]/85">
                   Informações iniciais sobre o bebê, os cuidadores e o acompanhamento pediátrico.
                 </p>
               </div>
@@ -552,7 +552,7 @@ export function DiagnosticFormPage({
               <div>
                 <label
                   htmlFor="preferredPlan"
-                  className="block text-sm font-medium text-[#233C56]"
+                  className="block text-sm font-medium text-[#355779]"
                 >
                   Modalidade de interesse (opcional)
                 </label>
@@ -560,7 +560,7 @@ export function DiagnosticFormPage({
                   id="preferredPlan"
                   value={formData.preferredPlan}
                   onChange={(e) => updateField('preferredPlan', e.target.value)}
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                 >
                   <option value="A decidir na conversa individual">
                     Ainda vou decidir na conversa individual
@@ -573,7 +573,7 @@ export function DiagnosticFormPage({
               <div>
                 <label
                   htmlFor="caregiverNames"
-                  className="block text-sm font-medium text-[#233C56]"
+                  className="block text-sm font-medium text-[#355779]"
                 >
                   1. Nome completo dos pais ou cuidadores *
                 </label>
@@ -583,13 +583,13 @@ export function DiagnosticFormPage({
                   value={formData.caregiverNames}
                   onChange={(e) => updateField('caregiverNames', e.target.value)}
                   placeholder="Ex.: Mariana Souza e Rafael Souza"
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
 
               <div className="grid gap-5 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="babyName" className="block text-sm font-medium text-[#233C56]">
+                  <label htmlFor="babyName" className="block text-sm font-medium text-[#355779]">
                     2. Nome do bebê *
                   </label>
                   <input
@@ -598,12 +598,12 @@ export function DiagnosticFormPage({
                     value={formData.babyName}
                     onChange={(e) => updateField('babyName', e.target.value)}
                     placeholder="Ex.: Helena"
-                    className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="birthDate" className="block text-sm font-medium text-[#233C56]">
+                  <label htmlFor="birthDate" className="block text-sm font-medium text-[#355779]">
                     3. Data de nascimento *
                   </label>
                   <input
@@ -611,14 +611,14 @@ export function DiagnosticFormPage({
                     type="date"
                     value={formData.birthDate}
                     onChange={(e) => updateField('birthDate', e.target.value)}
-                    className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                   />
                 </div>
               </div>
 
               {/* 4. Prematuro */}
               <div>
-                <p className="text-sm font-medium text-[#233C56]">
+                <p className="text-sm font-medium text-[#355779]">
                   4. Nasceu prematuro? Se sim, com quantas semanas? *
                 </p>
                 <div className="mt-2 flex flex-wrap gap-3">
@@ -630,8 +630,8 @@ export function DiagnosticFormPage({
                       key={option.value}
                       className={`inline-flex min-h-[42px] cursor-pointer items-center gap-2 rounded-xl border px-4 py-2 text-sm transition-colors ${
                         formData.premature === option.value
-                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
-                          : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
+                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-semibold text-[#355779]'
+                          : 'border-[#F2E9DD] bg-[#FFFDF8] text-[#355779] hover:border-[#B8CCE1]'
                       }`}
                     >
                       <input
@@ -660,7 +660,7 @@ export function DiagnosticFormPage({
                       value={formData.prematureWeeks}
                       onChange={(e) => updateField('prematureWeeks', e.target.value)}
                       placeholder="Ex.: 34 semanas"
-                      className="mt-1 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                      className="mt-1 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                     />
                   </div>
                 )}
@@ -668,7 +668,7 @@ export function DiagnosticFormPage({
 
               {/* 5. Condição de saúde */}
               <div>
-                <p className="text-sm font-medium text-[#233C56]">
+                <p className="text-sm font-medium text-[#355779]">
                   5. Possui alguma condição de saúde diagnosticada ou em investigação? *
                 </p>
                 <div className="mt-2 flex flex-wrap gap-3">
@@ -680,8 +680,8 @@ export function DiagnosticFormPage({
                       key={option.value}
                       className={`inline-flex min-h-[42px] cursor-pointer items-center gap-2 rounded-xl border px-4 py-2 text-sm transition-colors ${
                         formData.healthCondition === option.value
-                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
-                          : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
+                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-semibold text-[#355779]'
+                          : 'border-[#F2E9DD] bg-[#FFFDF8] text-[#355779] hover:border-[#B8CCE1]'
                       }`}
                     >
                       <input
@@ -704,14 +704,14 @@ export function DiagnosticFormPage({
                     value={formData.healthConditionDetails}
                     onChange={(e) => updateField('healthConditionDetails', e.target.value)}
                     placeholder="Se desejar, conte brevemente qual condição (ex.: refluxo, APLV, acompanhamento específico)."
-                    className="mt-3 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                    className="mt-3 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                   />
                 )}
               </div>
 
               {/* 6. Medicamentos ou vitaminas */}
               <div>
-                <p className="text-sm font-medium text-[#233C56]">
+                <p className="text-sm font-medium text-[#355779]">
                   6. Utiliza medicamentos ou vitaminas? *
                 </p>
                 <div className="mt-2 flex flex-wrap gap-3">
@@ -723,8 +723,8 @@ export function DiagnosticFormPage({
                       key={option.value}
                       className={`inline-flex min-h-[42px] cursor-pointer items-center gap-2 rounded-xl border px-4 py-2 text-sm transition-colors ${
                         formData.medications === option.value
-                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
-                          : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
+                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-semibold text-[#355779]'
+                          : 'border-[#F2E9DD] bg-[#FFFDF8] text-[#355779] hover:border-[#B8CCE1]'
                       }`}
                     >
                       <input
@@ -745,14 +745,14 @@ export function DiagnosticFormPage({
                     value={formData.medicationsDetails}
                     onChange={(e) => updateField('medicationsDetails', e.target.value)}
                     placeholder="Quais medicamentos ou vitaminas estão em uso?"
-                    className="mt-3 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                    className="mt-3 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                   />
                 )}
               </div>
 
               {/* 7. Avaliação pediátrica recente */}
               <div>
-                <p className="text-sm font-medium text-[#233C56]">
+                <p className="text-sm font-medium text-[#355779]">
                   7. O pediatra avaliou o crescimento e o ganho de peso recentemente? *
                 </p>
                 <div className="mt-2 grid gap-2.5 sm:grid-cols-3">
@@ -765,8 +765,8 @@ export function DiagnosticFormPage({
                       key={option}
                       className={`flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xl border px-3.5 py-2.5 text-sm transition-colors ${
                         formData.pediatricGrowthCheck === option
-                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
-                          : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
+                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-semibold text-[#355779]'
+                          : 'border-[#F2E9DD] bg-[#FFFDF8] text-[#355779] hover:border-[#B8CCE1]'
                       }`}
                     >
                       <input
@@ -788,18 +788,18 @@ export function DiagnosticFormPage({
           {/* STEP 2 */}
           {step === 2 && (
             <div className="space-y-6">
-              <div className="border-b border-[#355779]/15 pb-4">
-                <h2 className="font-display text-xl font-semibold text-[#233C56] sm:text-2xl">
+              <div className="border-b border-[#F2E9DD] pb-4">
+                <h2 className="font-display text-xl font-semibold text-[#355779] sm:text-2xl">
                   Etapa 2 – Alimentação e rotina diurna
                 </h2>
-                <p className="mt-1 text-sm text-[#233C56]/85">
+                <p className="mt-1 text-sm text-[#355779]/85">
                   Como transcorre o dia do bebê, suas sonecas, alimentação e rede de cuidados.
                 </p>
               </div>
 
               {/* 8. Alimentação */}
               <div>
-                <p className="text-sm font-medium text-[#233C56]">
+                <p className="text-sm font-medium text-[#355779]">
                   8. Como é a alimentação atual? *
                 </p>
                 <div className="mt-2 grid gap-2.5 sm:grid-cols-2">
@@ -808,8 +808,8 @@ export function DiagnosticFormPage({
                       key={option}
                       className={`flex min-h-[44px] cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-2.5 text-sm transition-colors ${
                         formData.feedingType === option
-                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
-                          : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
+                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-semibold text-[#355779]'
+                          : 'border-[#F2E9DD] bg-[#FFFDF8] text-[#355779] hover:border-[#B8CCE1]'
                       }`}
                     >
                       <input
@@ -830,7 +830,7 @@ export function DiagnosticFormPage({
               <div>
                 <label
                   htmlFor="morningWakeTime"
-                  className="block text-sm font-medium text-[#233C56]"
+                  className="block text-sm font-medium text-[#355779]"
                 >
                   9. Qual horário costuma acordar pela manhã? *
                 </label>
@@ -840,7 +840,7 @@ export function DiagnosticFormPage({
                   value={formData.morningWakeTime}
                   onChange={(e) => updateField('morningWakeTime', e.target.value)}
                   placeholder="Ex.: Entre 6h30 e 7h15"
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
 
@@ -848,7 +848,7 @@ export function DiagnosticFormPage({
               <div>
                 <label
                   htmlFor="daytimeNapsCountDuration"
-                  className="block text-sm font-medium text-[#233C56]"
+                  className="block text-sm font-medium text-[#355779]"
                 >
                   10. Quantas sonecas realiza por dia e quanto tempo duram? *
                 </label>
@@ -858,7 +858,7 @@ export function DiagnosticFormPage({
                   value={formData.daytimeNapsCountDuration}
                   onChange={(e) => updateField('daytimeNapsCountDuration', e.target.value)}
                   placeholder="Ex.: Faz cerca de 3 sonecas; duas costumam durar 30 a 40 minutos e uma à tarde chega a 1 hora."
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
 
@@ -866,7 +866,7 @@ export function DiagnosticFormPage({
               <div>
                 <label
                   htmlFor="daytimeSleepHowWhere"
-                  className="block text-sm font-medium text-[#233C56]"
+                  className="block text-sm font-medium text-[#355779]"
                 >
                   11. Como e onde dorme durante o dia? *
                 </label>
@@ -876,7 +876,7 @@ export function DiagnosticFormPage({
                   value={formData.daytimeSleepHowWhere}
                   onChange={(e) => updateField('daytimeSleepHowWhere', e.target.value)}
                   placeholder="Ex.: Adormece no colo ou mamando e depois tentamos transferir para o berço."
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
 
@@ -884,7 +884,7 @@ export function DiagnosticFormPage({
               <div>
                 <label
                   htmlFor="daytimeCaregiver"
-                  className="block text-sm font-medium text-[#233C56]"
+                  className="block text-sm font-medium text-[#355779]"
                 >
                   12. Quem cuida do bebê durante o dia? *
                 </label>
@@ -894,7 +894,7 @@ export function DiagnosticFormPage({
                   value={formData.daytimeCaregiver}
                   onChange={(e) => updateField('daytimeCaregiver', e.target.value)}
                   placeholder="Ex.: Mãe e avó materna / Creche no período da tarde"
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
             </div>
@@ -903,11 +903,11 @@ export function DiagnosticFormPage({
           {/* STEP 3 */}
           {step === 3 && (
             <div className="space-y-6">
-              <div className="border-b border-[#355779]/15 pb-4">
-                <h2 className="font-display text-xl font-semibold text-[#233C56] sm:text-2xl">
+              <div className="border-b border-[#F2E9DD] pb-4">
+                <h2 className="font-display text-xl font-semibold text-[#355779] sm:text-2xl">
                   Etapa 3 – Sono noturno e ambiente
                 </h2>
-                <p className="mt-1 text-sm text-[#233C56]/85">
+                <p className="mt-1 text-sm text-[#355779]/85">
                   Detalhes sobre o quarto, o ritual noturno, os despertares e a segurança do espaço
                   de sono.
                 </p>
@@ -915,15 +915,15 @@ export function DiagnosticFormPage({
 
               {/* 13. Onde dorme */}
               <div>
-                <p className="text-sm font-medium text-[#233C56]">13. Onde o bebê dorme? *</p>
+                <p className="text-sm font-medium text-[#355779]">13. Onde o bebê dorme? *</p>
                 <div className="mt-2 grid gap-2.5 sm:grid-cols-2">
                   {SLEEP_PLACE_OPTIONS.map((option) => (
                     <label
                       key={option}
                       className={`flex min-h-[44px] cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-2.5 text-sm transition-colors ${
                         formData.nightSleepPlace === option
-                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
-                          : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
+                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-semibold text-[#355779]'
+                          : 'border-[#F2E9DD] bg-[#FFFDF8] text-[#355779] hover:border-[#B8CCE1]'
                       }`}
                     >
                       <input
@@ -944,7 +944,7 @@ export function DiagnosticFormPage({
                     value={formData.nightSleepPlaceOther}
                     onChange={(e) => updateField('nightSleepPlaceOther', e.target.value)}
                     placeholder="Conte onde o bebê dorme à noite"
-                    className="mt-3 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                    className="mt-3 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                   />
                 )}
               </div>
@@ -953,7 +953,7 @@ export function DiagnosticFormPage({
               <div>
                 <label
                   htmlFor="roomEnvironment"
-                  className="block text-sm font-medium text-[#233C56]"
+                  className="block text-sm font-medium text-[#355779]"
                 >
                   14. Como é o ambiente do quarto? *
                 </label>
@@ -963,7 +963,7 @@ export function DiagnosticFormPage({
                   value={formData.roomEnvironment}
                   onChange={(e) => updateField('roomEnvironment', e.target.value)}
                   placeholder="Conte sobre iluminação (escuro total, abajur), temperatura, ventilação e ruídos."
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
 
@@ -971,7 +971,7 @@ export function DiagnosticFormPage({
               <div>
                 <label
                   htmlFor="bedtimeRitual"
-                  className="block text-sm font-medium text-[#233C56]"
+                  className="block text-sm font-medium text-[#355779]"
                 >
                   15. Existe algum ritual antes de dormir? *
                 </label>
@@ -981,14 +981,14 @@ export function DiagnosticFormPage({
                   value={formData.bedtimeRitual}
                   onChange={(e) => updateField('bedtimeRitual', e.target.value)}
                   placeholder="Ex.: Banho morno, massagem, troca para pijama, luz baixa e canção de ninar."
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
 
               <div className="grid gap-5 sm:grid-cols-2">
                 {/* 16. Horário que costuma adormecer */}
                 <div>
-                  <label htmlFor="bedtimeHour" className="block text-sm font-medium text-[#233C56]">
+                  <label htmlFor="bedtimeHour" className="block text-sm font-medium text-[#355779]">
                     16. Qual horário costuma adormecer? *
                   </label>
                   <input
@@ -997,7 +997,7 @@ export function DiagnosticFormPage({
                     value={formData.bedtimeHour}
                     onChange={(e) => updateField('bedtimeHour', e.target.value)}
                     placeholder="Ex.: Por volta das 20h30"
-                    className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                   />
                 </div>
 
@@ -1005,7 +1005,7 @@ export function DiagnosticFormPage({
                 <div>
                   <label
                     htmlFor="nightWakingsCount"
-                    className="block text-sm font-medium text-[#233C56]"
+                    className="block text-sm font-medium text-[#355779]"
                   >
                     18. Quantas vezes costuma acordar durante a madrugada? *
                   </label>
@@ -1015,7 +1015,7 @@ export function DiagnosticFormPage({
                     value={formData.nightWakingsCount}
                     onChange={(e) => updateField('nightWakingsCount', e.target.value)}
                     placeholder="Ex.: 3 a 4 vezes por noite"
-                    className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                   />
                 </div>
               </div>
@@ -1024,7 +1024,7 @@ export function DiagnosticFormPage({
               <div>
                 <label
                   htmlFor="sleepAssociations"
-                  className="block text-sm font-medium text-[#233C56]"
+                  className="block text-sm font-medium text-[#355779]"
                 >
                   17. O que precisa para conseguir adormecer? *
                 </label>
@@ -1034,19 +1034,19 @@ export function DiagnosticFormPage({
                   value={formData.sleepAssociations}
                   onChange={(e) => updateField('sleepAssociations', e.target.value)}
                   placeholder="Ex.: Colo em movimento, peito/mamadeira, chupeta, carinho nas costas no berço."
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
 
               {/* Perguntas adicionais de Segurança do Sono e Sinais Pediátricos */}
-              <div className="rounded-2xl border border-[#355779]/18 bg-[#F2E9DD]/90 p-5 space-y-5">
+              <div className="rounded-2xl border border-[#F2E9DD] bg-[#F2E9DD]/45 p-5 space-y-5">
                 <div className="flex items-start gap-2.5">
                   <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#355779]" aria-hidden="true" />
                   <div>
-                    <h3 className="font-display text-base font-semibold text-[#233C56]">
+                    <h3 className="font-display text-base font-semibold text-[#355779]">
                       Segurança do ambiente e observação de sinais importantes
                     </h3>
-                    <p className="mt-0.5 text-xs leading-relaxed text-[#233C56]/85">
+                    <p className="mt-0.5 text-xs leading-relaxed text-[#355779]/85">
                       Essas perguntas nos ajudam a orientar cuidados preventivos de sono seguro e
                       identificar pontos que merecem conversa com o pediatra.
                     </p>
@@ -1056,7 +1056,7 @@ export function DiagnosticFormPage({
                 <div>
                   <label
                     htmlFor="sleepPosition"
-                    className="block text-sm font-medium text-[#233C56]"
+                    className="block text-sm font-medium text-[#355779]"
                   >
                     Em qual posição o bebê é colocado para dormir? *
                   </label>
@@ -1064,7 +1064,7 @@ export function DiagnosticFormPage({
                     id="sleepPosition"
                     value={formData.sleepPosition}
                     onChange={(e) => updateField('sleepPosition', e.target.value)}
-                    className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                   >
                     <option value="">Selecione...</option>
                     <option value="Barriga para cima">Barriga para cima (decúbito dorsal)</option>
@@ -1080,7 +1080,7 @@ export function DiagnosticFormPage({
                   <div>
                     <label
                       htmlFor="sleepSurface"
-                      className="block text-sm font-medium text-[#233C56]"
+                      className="block text-sm font-medium text-[#355779]"
                     >
                       Como é a superfície onde dorme? *
                     </label>
@@ -1088,7 +1088,7 @@ export function DiagnosticFormPage({
                       id="sleepSurface"
                       value={formData.sleepSurface}
                       onChange={(e) => updateField('sleepSurface', e.target.value)}
-                      className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                      className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                     >
                       <option value="">Selecione...</option>
                       <option value="Colchão firme e plano">
@@ -1106,7 +1106,7 @@ export function DiagnosticFormPage({
                   <div>
                     <label
                       htmlFor="cribObjects"
-                      className="block text-sm font-medium text-[#233C56]"
+                      className="block text-sm font-medium text-[#355779]"
                     >
                       Há objetos no espaço de sono? *
                     </label>
@@ -1114,7 +1114,7 @@ export function DiagnosticFormPage({
                       id="cribObjects"
                       value={formData.cribObjects}
                       onChange={(e) => updateField('cribObjects', e.target.value)}
-                      className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                      className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                     >
                       <option value="">Selecione...</option>
                       <option value="Nenhum — espaço totalmente livre">
@@ -1131,7 +1131,7 @@ export function DiagnosticFormPage({
                 </div>
 
                 {showSafeSleepReminder && (
-                  <div className="flex items-start gap-2.5 rounded-xl border border-[#355779]/20 bg-[#FFFDF8] p-3.5 text-xs leading-relaxed text-[#233C56]">
+                  <div className="flex items-start gap-2.5 rounded-xl border border-[#355779]/20 bg-[#FFFDF8] p-3.5 text-xs leading-relaxed text-[#355779]">
                     <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#355779]" aria-hidden="true" />
                     <p>
                       <strong className="font-semibold">Lembrete educativo de sono seguro:</strong>{' '}
@@ -1144,7 +1144,7 @@ export function DiagnosticFormPage({
                 )}
 
                 <div>
-                  <p className="text-sm font-medium text-[#233C56]">
+                  <p className="text-sm font-medium text-[#355779]">
                     O bebê apresenta roncos frequentes, pausas respiratórias, respiração com
                     esforço, sudorese intensa ao dormir ou outros sinais que mereçam avaliação
                     pediátrica? *
@@ -1158,8 +1158,8 @@ export function DiagnosticFormPage({
                         key={option.value}
                         className={`inline-flex min-h-[42px] cursor-pointer items-center gap-2 rounded-xl border px-4 py-2 text-sm transition-colors ${
                           formData.respiratoryOrClinicalSigns === option.value
-                            ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
-                            : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
+                            ? 'border-[#355779] bg-[#B8CCE1]/30 font-semibold text-[#355779]'
+                            : 'border-[#F2E9DD] bg-[#FFFDF8] text-[#355779] hover:border-[#B8CCE1]'
                         }`}
                       >
                         <input
@@ -1186,9 +1186,9 @@ export function DiagnosticFormPage({
                         value={formData.respiratorySignsDetails}
                         onChange={(e) => updateField('respiratorySignsDetails', e.target.value)}
                         placeholder="Descreva brevemente o que tem observado."
-                        className="w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                        className="w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                       />
-                      <div className="flex items-start gap-2.5 rounded-xl border border-amber-700/20 bg-[#F7D889]/30 p-3.5 text-xs leading-relaxed text-[#233C56]">
+                      <div className="flex items-start gap-2.5 rounded-xl border border-amber-700/20 bg-[#F7D889]/30 p-3.5 text-xs leading-relaxed text-[#355779]">
                         <AlertCircle
                           className="mt-0.5 h-4 w-4 shrink-0 text-[#355779]"
                           aria-hidden="true"
@@ -1209,18 +1209,18 @@ export function DiagnosticFormPage({
           {/* STEP 4 */}
           {step === 4 && (
             <div className="space-y-6">
-              <div className="border-b border-[#355779]/15 pb-4">
-                <h2 className="font-display text-xl font-semibold text-[#233C56] sm:text-2xl">
+              <div className="border-b border-[#F2E9DD] pb-4">
+                <h2 className="font-display text-xl font-semibold text-[#355779] sm:text-2xl">
                   Etapa 4 – Expectativas da família
                 </h2>
-                <p className="mt-1 text-sm text-[#233C56]/85">
+                <p className="mt-1 text-sm text-[#355779]/85">
                   Queremos ouvir o que faz sentido para vocês e respeitar os limites da família.
                 </p>
               </div>
 
               {/* 19. Nível de cansaço */}
               <div>
-                <p className="text-sm font-medium text-[#233C56]">
+                <p className="text-sm font-medium text-[#355779]">
                   19. Como está o nível de cansaço da família? *
                 </p>
                 <div className="mt-2 space-y-2">
@@ -1229,8 +1229,8 @@ export function DiagnosticFormPage({
                       key={option}
                       className={`flex min-h-[44px] cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-2.5 text-sm transition-colors ${
                         formData.fatigueLevel === option
-                          ? 'border-[#355779] bg-[#F7D889]/75 font-semibold text-[#233C56] shadow-xs'
-                          : 'border-[#355779]/20 bg-[#FFFDF8] text-[#355779]'
+                          ? 'border-[#355779] bg-[#B8CCE1]/30 font-semibold text-[#355779]'
+                          : 'border-[#F2E9DD] bg-[#FFFDF8] text-[#355779] hover:border-[#B8CCE1]'
                       }`}
                     >
                       <input
@@ -1249,7 +1249,7 @@ export function DiagnosticFormPage({
 
               {/* 20. Principal objetivo */}
               <div>
-                <label htmlFor="mainGoal" className="block text-sm font-medium text-[#233C56]">
+                <label htmlFor="mainGoal" className="block text-sm font-medium text-[#355779]">
                   20. Qual é o principal objetivo dos responsáveis? *
                 </label>
                 <textarea
@@ -1258,13 +1258,13 @@ export function DiagnosticFormPage({
                   value={formData.mainGoal}
                   onChange={(e) => updateField('mainGoal', e.target.value)}
                   placeholder="Ex.: Ter horários mais previsíveis de sonecas e mais calma na hora de dormir à noite."
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
 
               {/* 21. O que não gostariam de fazer */}
               <div>
-                <label htmlFor="boundaries" className="block text-sm font-medium text-[#233C56]">
+                <label htmlFor="boundaries" className="block text-sm font-medium text-[#355779]">
                   21. O que não gostariam de fazer durante o processo? *
                 </label>
                 <textarea
@@ -1273,7 +1273,7 @@ export function DiagnosticFormPage({
                   value={formData.boundaries}
                   onChange={(e) => updateField('boundaries', e.target.value)}
                   placeholder="Ex.: Não queremos deixar o bebê chorando sozinho nem interromper as mamadas noturnas."
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
 
@@ -1281,7 +1281,7 @@ export function DiagnosticFormPage({
               <div>
                 <label
                   htmlFor="additionalNotes"
-                  className="block text-sm font-medium text-[#233C56]"
+                  className="block text-sm font-medium text-[#355779]"
                 >
                   22. Existe alguma informação adicional importante?
                 </label>
@@ -1291,13 +1291,13 @@ export function DiagnosticFormPage({
                   value={formData.additionalNotes}
                   onChange={(e) => updateField('additionalNotes', e.target.value)}
                   placeholder="Retorno ao trabalho, viagem próxima, irmãos mais velhos ou qualquer contexto relevante."
-                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#233C56] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
+                  className="mt-1.5 w-full rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2.5 text-sm text-[#355779] placeholder:text-[#355779]/45 focus:border-[#355779] focus:outline-none"
                 />
               </div>
 
               {/* Autorização de WhatsApp */}
-              <div className="rounded-2xl border border-[#355779]/18 bg-[#F2E9DD]/90 p-5 space-y-3">
-                <label className="flex cursor-pointer items-start gap-3 text-sm text-[#233C56]">
+              <div className="rounded-2xl border border-[#F2E9DD] bg-[#F2E9DD]/45 p-5 space-y-3">
+                <label className="flex cursor-pointer items-start gap-3 text-sm text-[#355779]">
                   <input
                     type="checkbox"
                     checked={formData.whatsappAuthorized}
@@ -1315,7 +1315,7 @@ export function DiagnosticFormPage({
                   <div className="pl-7">
                     <label
                       htmlFor="whatsappContact"
-                      className="block text-xs font-medium text-[#233C56]"
+                      className="block text-xs font-medium text-[#355779]"
                     >
                       Número de WhatsApp com DDD *
                     </label>
@@ -1325,15 +1325,15 @@ export function DiagnosticFormPage({
                       value={formData.whatsappContact}
                       onChange={(e) => updateField('whatsappContact', e.target.value)}
                       placeholder="(00) 00000-0000"
-                      className="mt-1 max-w-xs rounded-xl border border-[#355779]/20 bg-[#FFFDF8] px-3.5 py-2 text-sm text-[#233C56] focus:border-[#355779] focus:outline-none"
+                      className="mt-1 max-w-xs rounded-xl border border-[#B8CCE1] bg-[#FFFDF8] px-3.5 py-2 text-sm text-[#355779] focus:border-[#355779] focus:outline-none"
                     />
                   </div>
                 )}
               </div>
 
               {/* Aviso de privacidade e consentimento específico (LGPD dados da criança e saúde) */}
-              <div className="rounded-2xl border border-[#355779]/20 bg-[#FFFDF8]/90 p-5 space-y-3">
-                <p className="text-xs leading-relaxed text-[#233C56]">
+              <div className="rounded-2xl border border-[#F2E9DD] bg-[#E8E3EF]/40 p-5 space-y-3">
+                <p className="text-xs leading-relaxed text-[#355779]">
                   <strong className="font-semibold">
                     Privacidade e proteção de dados da criança (LGPD):
                   </strong>{' '}
@@ -1344,7 +1344,7 @@ export function DiagnosticFormPage({
                   é gravada no navegador ou transmitida a servidores externos.
                 </p>
 
-                <label className="flex cursor-pointer items-start gap-3 text-sm text-[#233C56]">
+                <label className="flex cursor-pointer items-start gap-3 text-sm text-[#355779]">
                   <input
                     type="checkbox"
                     checked={formData.privacyConsent}

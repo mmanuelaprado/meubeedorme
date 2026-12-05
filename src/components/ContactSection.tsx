@@ -9,7 +9,7 @@ export function ContactSection({onOpenWhatsApp, onStartForm}: ContactSectionProp
   return (
     <section id="contato" className="py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-3xl border border-[#355779]/18 bg-[#B8CCE1] px-6 py-12 text-center shadow-[0_10px_28px_rgba(53,87,121,0.1)] sm:px-12 sm:py-16">
+        <div className="relative overflow-hidden rounded-3xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 px-6 py-12 text-center shadow-[0_10px_28px_rgba(53,87,121,0.08)] backdrop-blur-xs sm:px-12 sm:py-16">
           {/* Subtle decorative moon & stars inside contact banner */}
           <svg
             aria-hidden="true"
@@ -21,13 +21,13 @@ export function ContactSection({onOpenWhatsApp, onStartForm}: ContactSectionProp
           </svg>
 
           <h2
-            className="font-display mx-auto max-w-2xl text-2xl leading-tight font-semibold tracking-normal text-[#233C56] sm:text-3xl lg:text-4xl"
+            className="font-display mx-auto max-w-2xl text-2xl leading-tight font-semibold tracking-normal text-[#355779] sm:text-3xl lg:text-4xl"
             style={{textWrap: 'balance'}}
           >
             Vamos conversar sobre o soninho do seu pequeno?
           </h2>
 
-          <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-[#233C56]/90 sm:text-lg">
+          <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-[#355779]/90 sm:text-lg">
             Estamos aqui para conhecer sua família e entender como podemos ajudar a organizar a
             rotina de descanso do seu bebê.
           </p>
@@ -45,7 +45,7 @@ export function ContactSection({onOpenWhatsApp, onStartForm}: ContactSectionProp
             <button
               type="button"
               onClick={onStartForm}
-              className="inline-flex min-h-[54px] items-center justify-center rounded-2xl border border-[#355779]/30 bg-[#FFFDF8] px-6 py-3.5 text-sm font-semibold text-[#355779] transition-colors hover:border-[#355779]/55 hover:bg-[#F2E9DD]/80"
+              className="inline-flex min-h-[54px] items-center justify-center rounded-2xl border border-[#B8CCE1] bg-[#FFFDF8] px-6 py-3.5 text-sm font-semibold text-[#355779] transition-colors hover:border-[#355779]/45 hover:bg-[#F2E9DD]/60"
             >
               Preencher formulário inicial
             </button>

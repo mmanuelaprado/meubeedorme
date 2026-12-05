@@ -12,7 +12,7 @@ const STEPS = [
     description:
       'Os responsáveis preenchem o formulário sobre a rotina e os hábitos de sono.',
     icon: ClipboardList,
-    tone: 'bg-[#FFFDF8] text-[#355779]',
+    tone: 'bg-[#B8CCE1]/40 text-[#355779]',
   },
   {
     number: '02',
@@ -20,7 +20,7 @@ const STEPS = [
     description:
       'Realizamos uma reunião online para conhecer melhor a realidade da família.',
     icon: Video,
-    tone: 'bg-[#F7D889] text-[#233C56]',
+    tone: 'bg-[#F7D889]/65 text-[#355779]',
   },
   {
     number: '03',
@@ -28,7 +28,7 @@ const STEPS = [
     description:
       'A família recebe orientações personalizadas sobre organização da rotina.',
     icon: BookOpenCheck,
-    tone: 'bg-[#FFFDF8] text-[#355779]',
+    tone: 'bg-[#E8E3EF]/90 text-[#355779]',
   },
   {
     number: '04',
@@ -36,7 +36,7 @@ const STEPS = [
     description:
       'Acompanhamos a implementação das orientações durante o período contratado.',
     icon: MessageCircleHeart,
-    tone: 'bg-[#F2E9DD] text-[#233C56]',
+    tone: 'bg-[#F2E9DD] text-[#355779]',
   },
 ];
 
@@ -47,7 +47,7 @@ export function HowItWorksSection({onStartForm}: HowItWorksSectionProps) {
       className="border-y border-[#B8CCE1]/40 py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div className="flex flex-col justify-between gap-6 rounded-3xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-6 shadow-[0_8px_24px_rgba(53,87,121,0.07)] backdrop-blur-xs sm:p-8 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="mb-3 text-sm font-medium text-[#355779]/80">Como funciona</p>
             <h2
@@ -68,7 +68,7 @@ export function HowItWorksSection({onStartForm}: HowItWorksSectionProps) {
         </div>
 
         {/* Illustrated 4-step timeline */}
-        <div className="relative mt-12">
+        <div className="relative mt-10">
           {/* Desktop connecting celestial hairline */}
           <div
             aria-hidden="true"
@@ -85,7 +85,7 @@ export function HowItWorksSection({onStartForm}: HowItWorksSectionProps) {
                   whileInView={{opacity: 1, y: 0}}
                   viewport={{once: true, margin: '-40px'}}
                   transition={{duration: 0.45, delay: index * 0.07, ease: [0.16, 1, 0.3, 1]}}
-                  className="relative flex flex-col rounded-2xl border border-[#355779]/18 bg-[#B8CCE1] p-6 shadow-[0_8px_24px_rgba(53,87,121,0.1)]"
+                  className="relative flex flex-col rounded-2xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-6 shadow-[0_8px_24px_rgba(53,87,121,0.07)] backdrop-blur-xs"
                 >
                   <div className="flex items-center justify-between gap-3">
                     <div
@@ -93,15 +93,15 @@ export function HowItWorksSection({onStartForm}: HowItWorksSectionProps) {
                     >
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </div>
-                    <span className="font-display text-2xl font-semibold text-[#355779]/45 tabular-nums">
+                    <span className="font-display text-2xl font-semibold text-[#355779]/40 tabular-nums">
                       {step.number}
                     </span>
                   </div>
 
-                  <h3 className="font-display mt-5 text-lg font-semibold text-[#233C56]">
+                  <h3 className="font-display mt-5 text-lg font-semibold text-[#355779]">
                     {step.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#233C56]/90">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#355779]/90">
                     {step.description}
                   </p>
                 </motion.div>

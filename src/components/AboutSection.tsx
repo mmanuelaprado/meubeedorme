@@ -29,7 +29,7 @@ export function AboutSection() {
       className="border-t border-[#B8CCE1]/40 py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
+        <div className="grid items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Left Illustration Column */}
           <motion.div
             initial={{opacity: 0, y: 16}}
@@ -38,7 +38,7 @@ export function AboutSection() {
             transition={{duration: 0.5, ease: [0.16, 1, 0.3, 1]}}
             className="order-2 lg:order-1 lg:col-span-5"
           >
-            <div className="h-full overflow-hidden rounded-3xl border border-[#355779]/20 bg-[#B8CCE1] p-2.5 shadow-[0_10px_28px_rgba(53,87,121,0.1)] sm:p-3">
+            <div className="h-full overflow-hidden rounded-3xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-2.5 shadow-[0_10px_28px_rgba(53,87,121,0.08)] backdrop-blur-xs sm:p-3">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#F2E9DD]/40 lg:aspect-auto lg:h-full lg:min-h-[380px]">
                 <img
                   src="/src/assets/images/photo_about_nursery_1796409593522.jpg"
@@ -56,7 +56,7 @@ export function AboutSection() {
             whileInView={{opacity: 1, y: 0}}
             viewport={{once: true, margin: '-60px'}}
             transition={{duration: 0.5, delay: 0.08, ease: [0.16, 1, 0.3, 1]}}
-            className="order-1 flex flex-col justify-center lg:order-2 lg:col-span-7"
+            className="order-1 flex flex-col justify-center rounded-3xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-6 shadow-[0_10px_28px_rgba(53,87,121,0.08)] backdrop-blur-xs sm:p-8 lg:order-2 lg:col-span-7"
           >
             <p className="mb-3 text-sm font-medium text-[#355779]/80">Sobre a consultoria</p>
 
@@ -67,7 +67,7 @@ export function AboutSection() {
               Mais tranquilidade para o bebê. Mais acolhimento para a família.
             </h2>
 
-            <div className="mt-5 space-y-4 text-base leading-relaxed text-[#2B435C]">
+            <div className="mt-5 space-y-4 text-base leading-relaxed text-[#355779]/90">
               <p>
                 A chegada de um bebê transforma a rotina de toda a família. As noites interrompidas,
                 as sonecas curtas e a dificuldade para estabelecer horários podem deixar os pais
@@ -80,7 +80,7 @@ export function AboutSection() {
               </p>
             </div>
 
-            <div className="mt-8 grid gap-4 border-t border-[#B8CCE1]/50 pt-7 sm:grid-cols-3">
+            <div className="mt-8 grid gap-5 border-t border-[#F2E9DD] pt-7 sm:grid-cols-3">
               {BENEFITS.map((benefit) => {
                 const Icon = benefit.icon;
                 return (
@@ -91,7 +91,7 @@ export function AboutSection() {
                     <h3 className="font-display text-base font-semibold text-[#355779]">
                       {benefit.title}
                     </h3>
-                    <p className="text-sm leading-relaxed text-[#2B435C]/90">
+                    <p className="text-sm leading-relaxed text-[#355779]/85">
                       {benefit.description}
                     </p>
                   </div>

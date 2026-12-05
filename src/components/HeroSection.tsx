@@ -19,13 +19,23 @@ export function HeroSection({onExploreConsultoria, onStartForm}: HeroSectionProp
             initial={{opacity: 0, y: 14}}
             animate={{opacity: 1, y: 0}}
             transition={{duration: 0.5, ease: [0.16, 1, 0.3, 1]}}
-            className="lg:col-span-6"
+            className="rounded-3xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-6 shadow-[0_10px_28px_rgba(53,87,121,0.08)] backdrop-blur-xs sm:p-8 lg:col-span-6 lg:p-9"
           >
-            <p className="mb-4 flex flex-wrap items-baseline gap-2 text-sm font-medium text-[#355779]/85">
-              <span className="font-brand text-xl font-bold text-[#355779]">Meu Bebê Dorme</span>
-              <span aria-hidden="true">·</span>
-              <span>Consultoria do Sono Infantil</span>
-            </p>
+            <div className="mb-5 flex flex-wrap items-center gap-3.5">
+              <img
+                src="/images/logo-meu-bebe-dorme.png"
+                alt="Logo Meu Bebê Dorme"
+                className="h-14 w-auto shrink-0 object-contain sm:h-16"
+              />
+              <div>
+                <p className="font-brand text-2xl font-bold text-[#355779] sm:text-[1.75rem]">
+                  Meu Bebê Dorme
+                </p>
+                <p className="text-sm font-medium text-[#355779]/85">
+                  Consultoria do Sono Infantil
+                </p>
+              </div>
+            </div>
 
             <h1
               className="font-display text-3xl leading-[1.18] font-semibold tracking-normal text-[#355779] sm:text-4xl lg:text-[2.75rem]"
@@ -34,7 +44,7 @@ export function HeroSection({onExploreConsultoria, onStartForm}: HeroSectionProp
               Noites mais tranquilas começam com uma rotina acolhedora.
             </h1>
 
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-[#2B435C] sm:text-lg">
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-[#355779]/90 sm:text-lg">
               Cada bebê tem seu próprio ritmo. Nossa consultoria ajuda famílias a compreenderem e
               organizarem a rotina de sono dos pequenos, respeitando suas necessidades e a realidade
               de cada família.
@@ -85,7 +95,7 @@ export function HeroSection({onExploreConsultoria, onStartForm}: HeroSectionProp
               <path d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646Z" />
             </svg>
 
-            <div className="relative overflow-hidden rounded-3xl border border-[#355779]/20 bg-[#B8CCE1] p-2.5 shadow-[0_10px_28px_rgba(53,87,121,0.1)] sm:p-3.5">
+            <div className="relative overflow-hidden rounded-3xl border-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/95 p-2.5 shadow-[0_10px_28px_rgba(53,87,121,0.08)] backdrop-blur-xs sm:p-3.5">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#FFFDF8]">
                 <img
                   src="/src/assets/images/photo_hero_nursery_1796409592746.jpg"

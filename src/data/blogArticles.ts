@@ -1,7 +1,19 @@
+export const BLOG_CATEGORIES = [
+  'Rotina de sono infantil',
+  'Sonecas e cochilos',
+  'Despertares noturnos',
+  'Hábitos e associações de sono',
+  'Ambiente e sono seguro',
+  'Desenvolvimento e sono do bebê',
+] as const;
+
+export type BlogCategory = (typeof BLOG_CATEGORIES)[number];
+
 export interface BlogArticle {
   id: string;
   title: string;
-  category: string;
+  category: BlogCategory;
+  filterCategories: BlogCategory[];
   readTime: string;
   excerpt: string;
   image: string;
@@ -20,7 +32,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     id: 'rotina-de-sonecas',
     title: 'Como organizar a rotina de sonecas?',
-    category: 'Rotina diurna',
+    category: 'Sonecas e cochilos',
+    filterCategories: ['Sonecas e cochilos', 'Rotina de sono infantil'],
     readTime: '4 min de leitura',
     excerpt:
       'Entenda como observar os intervalos de vigília e respeitar o ritmo de cada fase sem depender de horários rígidos.',
@@ -55,7 +68,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     id: 'por-que-acorda-tantas-vezes',
     title: 'Por que meu bebê acorda tantas vezes?',
-    category: 'Desenvolvimento',
+    category: 'Despertares noturnos',
+    filterCategories: ['Despertares noturnos', 'Desenvolvimento e sono do bebê'],
     readTime: '5 min de leitura',
     excerpt:
       'Compreenda a arquitetura do sono infantil, a necessidade de alimentação, o conforto emocional e os saltos do desenvolvimento.',
@@ -91,7 +105,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     id: 'ritual-antes-de-dormir',
     title: 'Como criar um ritual antes de dormir?',
-    category: 'Acolhimento noturno',
+    category: 'Rotina de sono infantil',
+    filterCategories: ['Rotina de sono infantil', 'Hábitos e associações de sono'],
     readTime: '4 min de leitura',
     excerpt:
       'Pequenos gestos repetidos com calma ajudam a sinalizar ao corpo e às emoções do bebê que a noite está chegando.',
@@ -125,7 +140,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     id: 'ambiente-de-sono',
     title: 'O que é importante no ambiente de sono?',
-    category: 'Ambiente tranquilo',
+    category: 'Ambiente e sono seguro',
+    filterCategories: ['Ambiente e sono seguro'],
     readTime: '4 min de leitura',
     excerpt:
       'Iluminação, temperatura agradável e controle de ruídos favorecem um descanso contínuo e confortável para o pequeno.',
@@ -160,7 +176,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     id: 'sinais-de-sono',
     title: 'Como identificar os sinais de sono?',
-    category: 'Observação gentil',
+    category: 'Hábitos e associações de sono',
+    filterCategories: ['Hábitos e associações de sono', 'Desenvolvimento e sono do bebê'],
     readTime: '3 min de leitura',
     excerpt:
       'Aprender a reconhecer os primeiros indícios de cansaço evita que o bebê entre em exaustão e tenha mais dificuldade para relaxar.',
@@ -196,7 +213,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     id: 'sono-seguro',
     title: 'Sono seguro: cuidados importantes para o bebê',
-    category: 'Segurança e saúde',
+    category: 'Ambiente e sono seguro',
+    filterCategories: ['Ambiente e sono seguro'],
     readTime: '5 min de leitura',
     excerpt:
       'Conheça as recomendações essenciais de órgãos pediátricos para manter o espaço de sono protegido em todos os descansos.',

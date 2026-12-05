@@ -1,21 +1,29 @@
-import {BrandMark} from './BrandMark';
-
 interface FooterProps {
   onNavigateHomeSection: (sectionId: string) => void;
+  onOpenBlog: () => void;
   onOpenForm: () => void;
   onOpenPrivacy: () => void;
 }
 
-export function Footer({onNavigateHomeSection, onOpenForm, onOpenPrivacy}: FooterProps) {
+export function Footer({
+  onNavigateHomeSection,
+  onOpenBlog,
+  onOpenForm,
+  onOpenPrivacy,
+}: FooterProps) {
   return (
-    <footer className="relative z-10 border-t border-[#B8CCE1]/50 bg-[#F2E9DD]/45 py-12 backdrop-blur-xs sm:py-14">
+    <footer className="relative z-10 border-t-[1.5px] border-[#F2E9DD] bg-[#FFFDF8]/92 py-12 backdrop-blur-xs sm:py-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
-          <div className="flex items-center gap-3">
-            <BrandMark className="h-8 w-8 shrink-0" />
+          <div className="flex items-center gap-3.5">
+            <img
+              src="/images/logo-meu-bebe-dorme.png"
+              alt="Logo Meu Bebê Dorme"
+              className="h-12 w-auto shrink-0 object-contain sm:h-14"
+            />
             <div>
               <p className="font-brand text-2xl font-bold text-[#355779]">Meu Bebê Dorme</p>
-              <p className="text-xs text-[#2B435C]/80">Consultoria do Sono Infantil</p>
+              <p className="text-xs text-[#355779]/80">Consultoria do Sono Infantil</p>
             </div>
           </div>
 
@@ -43,10 +51,10 @@ export function Footer({onNavigateHomeSection, onOpenForm, onOpenPrivacy}: Foote
             </button>
             <button
               type="button"
-              onClick={() => onNavigateHomeSection('dicas')}
+              onClick={onOpenBlog}
               className="font-medium text-[#355779] transition-colors hover:text-[#233C56]"
             >
-              Dicas
+              Blog do Soninho
             </button>
             <button
               type="button"
